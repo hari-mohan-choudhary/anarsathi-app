@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "594527242642",
+    "project_id": "anarsathi-416b5",
+    "storage_bucket": "anarsathi-416b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:594527242642:android:faad0a11487bc29de5d94b",
+        "android_client_info": {
+          "package_name": "com.anarsathi.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9987zx7c45JFoItm1625oOvJmEfck1l4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
